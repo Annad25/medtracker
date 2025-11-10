@@ -45,7 +45,7 @@ This project allows users to:
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/<your-username>/medtracker.git
+git clone https://github.com/Annad25/medtracker.git
 cd medtracker
 ```
 
